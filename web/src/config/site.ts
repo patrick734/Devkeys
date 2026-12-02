@@ -12,13 +12,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    devkeys: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    devkeys: "0x112eDa3cFc4CfFFf28A4E4e52DE8AB9B5CDD1198" as `0x${string}` | "",
+    feeVault: "0x31647D5d43beaEE023152cfb5c027e0C7380f6f2" as `0x${string}` | "",
     /** The $KEYS token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block Devkeys was deployed at. */
-  deployBlock: 0,
+  deployBlock: 15585063,
 
   /** ElyNames on Elysium, for showing names next to wallets. */
   elyNames: {

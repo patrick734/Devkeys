@@ -1,0 +1,10 @@
+{
+  "chainId": 99901,
+  "deployBlock": 15585063,
+  "owner": "0x639618ed7a2342E2B472B64A6CF90520f062A266",
+  "treasury": "0x639618ed7a2342E2B472B64A6CF90520f062A266",
+  "KeysFeeVault": "0x31647D5d43beaEE023152cfb5c027e0C7380f6f2",
+  "Devkeys": "0x112eDa3cFc4CfFFf28A4E4e52DE8AB9B5CDD1198",
+  "keyStartPrice": "10000000000000000",
+  "fees": { "creatorBps": 400, "holdersBps": 200, "protocolBps": 200 }
+}
