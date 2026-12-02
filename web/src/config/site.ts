@@ -15,7 +15,7 @@ export const SITE = {
     devkeys: "0x112eDa3cFc4CfFFf28A4E4e52DE8AB9B5CDD1198" as `0x${string}` | "",
     feeVault: "0x31647D5d43beaEE023152cfb5c027e0C7380f6f2" as `0x${string}` | "",
     /** The $KEYS token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0x1f34f8036793685f5d1b9298787da9d636564299" as `0x${string}` | "",
   },
   /** Block Devkeys was deployed at. */
   deployBlock: 15585063,
